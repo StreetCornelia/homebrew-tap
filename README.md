@@ -1,6 +1,6 @@
 # Dash 的 Homebrew Tap
 
-这里集中维护个人工具的安装配方。使用完整名称安装时，Homebrew 会自动添加这个 Tap。
+每个工具都有独立的安装配方，可以单独安装、升级和卸载。使用完整名称安装时，Homebrew 会自动添加这个 Tap。
 
 ## spcli
 
@@ -12,4 +12,4 @@ spcli --help
 spcli status --format json
 ```
 
-[源码和使用说明](https://github.com/StreetCornelia/tools/tree/main/spcli) · [Windows 下载](https://github.com/StreetCornelia/tools/tree/main/spcli#windows)
+[源码和使用说明](https://github.com/StreetCornelia/brew-tools/tree/main/spcli) · [Windows 下载](https://github.com/StreetCornelia/brew-tools/tree/main/spcli#windows)
