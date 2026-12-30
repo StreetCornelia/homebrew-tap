@@ -9,7 +9,7 @@ cask "stand-up-wechat" do
   homepage "https://github.com/StreetCornelia/homebrew-tap#stand-up-wechat"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "StandUpWeChat.app"
 

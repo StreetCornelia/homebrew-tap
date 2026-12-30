@@ -18,6 +18,8 @@ spcli status --format json
 
 微信站起来（微信账号中心）用于管理多个微信账号、浏览和导出本机聊天记录。适用于 Apple 芯片的 Mac，要求 macOS 14 或更高版本。请先安装官方微信。
 
+如果 Homebrew 提示此 Cask 来自未受信任的 Tap，请先核对 [Cask 配方](Casks/stand-up-wechat.rb)，确认后执行 `brew trust --cask streetcornelia/tap/stand-up-wechat`，再重新安装。
+
 ```sh
 brew install --cask StreetCornelia/tap/stand-up-wechat
 open /Applications/StandUpWeChat.app
