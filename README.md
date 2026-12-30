@@ -13,3 +13,21 @@ spcli status --format json
 ```
 
 [源码和使用说明](https://github.com/StreetCornelia/brew-tools/tree/main/spcli) · [Windows 下载](https://github.com/StreetCornelia/brew-tools/tree/main/spcli#windows)
+
+## stand-up-wechat
+
+微信站起来（微信账号中心）用于管理多个微信账号、浏览和导出本机聊天记录。适用于 Apple 芯片的 Mac，要求 macOS 14 或更高版本。请先安装官方微信。
+
+```sh
+brew install --cask StreetCornelia/tap/stand-up-wechat
+open /Applications/StandUpWeChat.app
+```
+
+应用使用自签名证书，尚未通过 Apple 公证。macOS 可能会阻止首次打开。请先核对[发布页](https://github.com/StreetCornelia/homebrew-tap/releases?q=stand-up-wechat)的来源与 SHA-256。此 Tap 提供二进制安装包，源码保持私有。
+
+```sh
+brew upgrade --cask StreetCornelia/tap/stand-up-wechat
+brew uninstall --cask stand-up-wechat
+```
+
+卸载只移除账号中心应用，保留账号数据、备份和导出文件。
